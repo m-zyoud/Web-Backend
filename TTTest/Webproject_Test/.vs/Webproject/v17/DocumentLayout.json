@@ -1,0 +1,373 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\asus\\OneDrive\\Desktop\\TTTest\\Webproject_Test\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{07F7A230-6F46-44D5-B118-B34F380103C0}|Webproject\\Webproject.csproj|c:\\users\\asus\\onedrive\\desktop\\tttest\\webproject_test\\webproject\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07F7A230-6F46-44D5-B118-B34F380103C0}|Webproject\\Webproject.csproj|solutionrelative:webproject\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07F7A230-6F46-44D5-B118-B34F380103C0}|Webproject\\Webproject.csproj|c:\\users\\asus\\onedrive\\desktop\\tttest\\webproject_test\\webproject\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{07F7A230-6F46-44D5-B118-B34F380103C0}|Webproject\\Webproject.csproj|solutionrelative:webproject\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07F7A230-6F46-44D5-B118-B34F380103C0}|Webproject\\Webproject.csproj|c:\\users\\asus\\onedrive\\desktop\\tttest\\webproject_test\\webproject\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{07F7A230-6F46-44D5-B118-B34F380103C0}|Webproject\\Webproject.csproj|solutionrelative:webproject\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07F7A230-6F46-44D5-B118-B34F380103C0}|Webproject\\Webproject.csproj|c:\\users\\asus\\onedrive\\desktop\\tttest\\webproject_test\\webproject\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{07F7A230-6F46-44D5-B118-B34F380103C0}|Webproject\\Webproject.csproj|solutionrelative:webproject\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07F7A230-6F46-44D5-B118-B34F380103C0}|Webproject\\Webproject.csproj|c:\\users\\asus\\onedrive\\desktop\\tttest\\webproject_test\\webproject\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{07F7A230-6F46-44D5-B118-B34F380103C0}|Webproject\\Webproject.csproj|solutionrelative:webproject\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07F7A230-6F46-44D5-B118-B34F380103C0}|Webproject\\Webproject.csproj|c:\\users\\asus\\onedrive\\desktop\\tttest\\webproject_test\\webproject\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{07F7A230-6F46-44D5-B118-B34F380103C0}|Webproject\\Webproject.csproj|solutionrelative:webproject\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07F7A230-6F46-44D5-B118-B34F380103C0}|Webproject\\Webproject.csproj|c:\\users\\asus\\onedrive\\desktop\\tttest\\webproject_test\\webproject\\views\\product\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{07F7A230-6F46-44D5-B118-B34F380103C0}|Webproject\\Webproject.csproj|solutionrelative:webproject\\views\\product\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07F7A230-6F46-44D5-B118-B34F380103C0}|Webproject\\Webproject.csproj|c:\\users\\asus\\onedrive\\desktop\\tttest\\webproject_test\\webproject\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{07F7A230-6F46-44D5-B118-B34F380103C0}|Webproject\\Webproject.csproj|solutionrelative:webproject\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07F7A230-6F46-44D5-B118-B34F380103C0}|Webproject\\Webproject.csproj|c:\\users\\asus\\onedrive\\desktop\\tttest\\webproject_test\\webproject\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{07F7A230-6F46-44D5-B118-B34F380103C0}|Webproject\\Webproject.csproj|solutionrelative:webproject\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07F7A230-6F46-44D5-B118-B34F380103C0}|Webproject\\Webproject.csproj|c:\\users\\asus\\onedrive\\desktop\\tttest\\webproject_test\\webproject\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{07F7A230-6F46-44D5-B118-B34F380103C0}|Webproject\\Webproject.csproj|solutionrelative:webproject\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07F7A230-6F46-44D5-B118-B34F380103C0}|Webproject\\Webproject.csproj|c:\\users\\asus\\onedrive\\desktop\\tttest\\webproject_test\\webproject\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{07F7A230-6F46-44D5-B118-B34F380103C0}|Webproject\\Webproject.csproj|solutionrelative:webproject\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07F7A230-6F46-44D5-B118-B34F380103C0}|Webproject\\Webproject.csproj|c:\\users\\asus\\onedrive\\desktop\\tttest\\webproject_test\\webproject\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{07F7A230-6F46-44D5-B118-B34F380103C0}|Webproject\\Webproject.csproj|solutionrelative:webproject\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07F7A230-6F46-44D5-B118-B34F380103C0}|Webproject\\Webproject.csproj|c:\\users\\asus\\onedrive\\desktop\\tttest\\webproject_test\\webproject\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07F7A230-6F46-44D5-B118-B34F380103C0}|Webproject\\Webproject.csproj|solutionrelative:webproject\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07F7A230-6F46-44D5-B118-B34F380103C0}|Webproject\\Webproject.csproj|c:\\users\\asus\\onedrive\\desktop\\tttest\\webproject_test\\webproject\\models\\productcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07F7A230-6F46-44D5-B118-B34F380103C0}|Webproject\\Webproject.csproj|solutionrelative:webproject\\models\\productcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07F7A230-6F46-44D5-B118-B34F380103C0}|Webproject\\Webproject.csproj|c:\\users\\asus\\onedrive\\desktop\\tttest\\webproject_test\\webproject\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07F7A230-6F46-44D5-B118-B34F380103C0}|Webproject\\Webproject.csproj|solutionrelative:webproject\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07F7A230-6F46-44D5-B118-B34F380103C0}|Webproject\\Webproject.csproj|c:\\users\\asus\\onedrive\\desktop\\tttest\\webproject_test\\webproject\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07F7A230-6F46-44D5-B118-B34F380103C0}|Webproject\\Webproject.csproj|solutionrelative:webproject\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07F7A230-6F46-44D5-B118-B34F380103C0}|Webproject\\Webproject.csproj|c:\\users\\asus\\onedrive\\desktop\\tttest\\webproject_test\\webproject\\migrations\\productcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07F7A230-6F46-44D5-B118-B34F380103C0}|Webproject\\Webproject.csproj|solutionrelative:webproject\\migrations\\productcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07F7A230-6F46-44D5-B118-B34F380103C0}|Webproject\\Webproject.csproj|c:\\users\\asus\\onedrive\\desktop\\tttest\\webproject_test\\webproject\\migrations\\20240930141159_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07F7A230-6F46-44D5-B118-B34F380103C0}|Webproject\\Webproject.csproj|solutionrelative:webproject\\migrations\\20240930141159_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07F7A230-6F46-44D5-B118-B34F380103C0}|Webproject\\Webproject.csproj|c:\\users\\asus\\onedrive\\desktop\\tttest\\webproject_test\\webproject\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07F7A230-6F46-44D5-B118-B34F380103C0}|Webproject\\Webproject.csproj|solutionrelative:webproject\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07F7A230-6F46-44D5-B118-B34F380103C0}|Webproject\\Webproject.csproj|c:\\users\\asus\\onedrive\\desktop\\tttest\\webproject_test\\webproject\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07F7A230-6F46-44D5-B118-B34F380103C0}|Webproject\\Webproject.csproj|solutionrelative:webproject\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07F7A230-6F46-44D5-B118-B34F380103C0}|Webproject\\Webproject.csproj|c:\\users\\asus\\onedrive\\desktop\\tttest\\webproject_test\\webproject\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{07F7A230-6F46-44D5-B118-B34F380103C0}|Webproject\\Webproject.csproj|solutionrelative:webproject\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07F7A230-6F46-44D5-B118-B34F380103C0}|Webproject\\Webproject.csproj|c:\\users\\asus\\onedrive\\desktop\\tttest\\webproject_test\\webproject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{07F7A230-6F46-44D5-B118-B34F380103C0}|Webproject\\Webproject.csproj|solutionrelative:webproject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\asus\\OneDrive\\Desktop\\TTTest\\Webproject_Test\\Webproject\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Webproject\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\asus\\OneDrive\\Desktop\\TTTest\\Webproject_Test\\Webproject\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Webproject\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-27T20:13:26.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ProductContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\OneDrive\\Desktop\\TTTest\\Webproject_Test\\Webproject\\Migrations\\ProductContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Webproject\\Migrations\\ProductContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\asus\\OneDrive\\Desktop\\TTTest\\Webproject_Test\\Webproject\\Migrations\\ProductContextModelSnapshot.cs",
+              "RelativeToolTip": "Webproject\\Migrations\\ProductContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-27T20:11:43.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\OneDrive\\Desktop\\TTTest\\Webproject_Test\\Webproject\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Webproject\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\asus\\OneDrive\\Desktop\\TTTest\\Webproject_Test\\Webproject\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Webproject\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-01T23:39:13.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\OneDrive\\Desktop\\TTTest\\Webproject_Test\\Webproject\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Webproject\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\asus\\OneDrive\\Desktop\\TTTest\\Webproject_Test\\Webproject\\Models\\Product.cs",
+              "RelativeToolTip": "Webproject\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-01T23:37:27.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ProductContext.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\OneDrive\\Desktop\\TTTest\\Webproject_Test\\Webproject\\Models\\ProductContext.cs",
+              "RelativeDocumentMoniker": "Webproject\\Models\\ProductContext.cs",
+              "ToolTip": "C:\\Users\\asus\\OneDrive\\Desktop\\TTTest\\Webproject_Test\\Webproject\\Models\\ProductContext.cs",
+              "RelativeToolTip": "Webproject\\Models\\ProductContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-01T23:38:46.266Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\OneDrive\\Desktop\\TTTest\\Webproject_Test\\Webproject\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Webproject\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\asus\\OneDrive\\Desktop\\TTTest\\Webproject_Test\\Webproject\\Models\\User.cs",
+              "RelativeToolTip": "Webproject\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-01T23:39:07.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\asus\\OneDrive\\Desktop\\TTTest\\Webproject_Test\\Webproject\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Webproject\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\asus\\OneDrive\\Desktop\\TTTest\\Webproject_Test\\Webproject\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "Webproject\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-01T17:22:25.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\asus\\OneDrive\\Desktop\\TTTest\\Webproject_Test\\Webproject\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Webproject\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\asus\\OneDrive\\Desktop\\TTTest\\Webproject_Test\\Webproject\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "Webproject\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-01T23:14:35.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\asus\\OneDrive\\Desktop\\TTTest\\Webproject_Test\\Webproject\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Webproject\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\asus\\OneDrive\\Desktop\\TTTest\\Webproject_Test\\Webproject\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Webproject\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-01T17:04:04.856Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\asus\\OneDrive\\Desktop\\TTTest\\Webproject_Test\\Webproject\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "Webproject\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\asus\\OneDrive\\Desktop\\TTTest\\Webproject_Test\\Webproject\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "Webproject\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-01T23:28:09.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\asus\\OneDrive\\Desktop\\TTTest\\Webproject_Test\\Webproject\\Views\\Product\\Create.cshtml",
+              "RelativeDocumentMoniker": "Webproject\\Views\\Product\\Create.cshtml",
+              "ToolTip": "C:\\Users\\asus\\OneDrive\\Desktop\\TTTest\\Webproject_Test\\Webproject\\Views\\Product\\Create.cshtml",
+              "RelativeToolTip": "Webproject\\Views\\Product\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-01T23:28:11.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\OneDrive\\Desktop\\TTTest\\Webproject_Test\\Webproject\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Webproject\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\asus\\OneDrive\\Desktop\\TTTest\\Webproject_Test\\Webproject\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Webproject\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-29T16:37:59.805Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\asus\\OneDrive\\Desktop\\TTTest\\Webproject_Test\\Webproject\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Webproject\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\asus\\OneDrive\\Desktop\\TTTest\\Webproject_Test\\Webproject\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Webproject\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-27T20:13:30.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\asus\\OneDrive\\Desktop\\TTTest\\Webproject_Test\\Webproject\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Webproject\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\asus\\OneDrive\\Desktop\\TTTest\\Webproject_Test\\Webproject\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Webproject\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABoAAAAAAAAAAAAiwDkAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-27T20:13:32.718Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\asus\\OneDrive\\Desktop\\TTTest\\Webproject_Test\\Webproject\\Views\\Product\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Webproject\\Views\\Product\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\asus\\OneDrive\\Desktop\\TTTest\\Webproject_Test\\Webproject\\Views\\Product\\Delete.cshtml",
+              "RelativeToolTip": "Webproject\\Views\\Product\\Delete.cshtml",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAgwDIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-01T23:28:13.499Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\asus\\OneDrive\\Desktop\\TTTest\\Webproject_Test\\Webproject\\Views\\Product\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Webproject\\Views\\Product\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\asus\\OneDrive\\Desktop\\TTTest\\Webproject_Test\\Webproject\\Views\\Product\\Edit.cshtml",
+              "RelativeToolTip": "Webproject\\Views\\Product\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-01T23:30:40.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\asus\\OneDrive\\Desktop\\TTTest\\Webproject_Test\\Webproject\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "Webproject\\Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\asus\\OneDrive\\Desktop\\TTTest\\Webproject_Test\\Webproject\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "Webproject\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-01T18:15:03.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "20240930141159_initial.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\OneDrive\\Desktop\\TTTest\\Webproject_Test\\Webproject\\Migrations\\20240930141159_initial.cs",
+              "RelativeDocumentMoniker": "Webproject\\Migrations\\20240930141159_initial.cs",
+              "ToolTip": "C:\\Users\\asus\\OneDrive\\Desktop\\TTTest\\Webproject_Test\\Webproject\\Migrations\\20240930141159_initial.cs",
+              "RelativeToolTip": "Webproject\\Migrations\\20240930141159_initial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-27T20:11:32.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\OneDrive\\Desktop\\TTTest\\Webproject_Test\\Webproject\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Webproject\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\asus\\OneDrive\\Desktop\\TTTest\\Webproject_Test\\Webproject\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Webproject\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-01T23:40:47.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\OneDrive\\Desktop\\TTTest\\Webproject_Test\\Webproject\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Webproject\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\asus\\OneDrive\\Desktop\\TTTest\\Webproject_Test\\Webproject\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Webproject\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAUwDEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-01T17:13:40.91Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\asus\\OneDrive\\Desktop\\TTTest\\Webproject_Test\\Webproject\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "Webproject\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\asus\\OneDrive\\Desktop\\TTTest\\Webproject_Test\\Webproject\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "Webproject\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-06-27T20:10:31.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\asus\\OneDrive\\Desktop\\TTTest\\Webproject_Test\\Webproject\\appsettings.json",
+              "RelativeDocumentMoniker": "Webproject\\appsettings.json",
+              "ToolTip": "C:\\Users\\asus\\OneDrive\\Desktop\\TTTest\\Webproject_Test\\Webproject\\appsettings.json",
+              "RelativeToolTip": "Webproject\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-26T22:04:23.426Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
